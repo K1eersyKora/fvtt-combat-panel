@@ -28,11 +28,22 @@ DM 在 Windows 电脑运行桌面服务并登录普通玩家席位，玩家用 A
 - 玩家 [Android APK](https://github.com/K1eersyKora/fvtt-combat-panel/releases/download/mobile-v0.5.5/FVTT-Mobile-0.5.5.apk)
 - [中文使用说明](docs/MOBILE-TABLE.md) · [发行页](https://github.com/K1eersyKora/fvtt-combat-panel/releases/tag/mobile-v0.5.5) · [两端源码](mobile-table/)
 
+## 三维渲染加速与本地缓存客户端
+
+两套可独立使用的 Foundry VTT 性能与省流工具：
+
+- **3D Canvas 渲染加速与显存优化（`fvtt-3d-canvas-turbo` 1.0.0）**：零强制依赖，不绑定特定规则系统或 `lib-wrapper`，未启用 3D Canvas 时安全静默待机；启用 3D Canvas 8.0.0 时自动提供选中描边裁剪、零画损 4096 阴影缓存、雾效合并、切景显存 LRU 自动回收与安全静态 GLB 实例化合批。
+  - [Foundry 安装清单](https://github.com/K1eersyKora/fvtt-combat-panel/releases/download/3d-perf-cache-v1.0.0/fvtt-3d-canvas-turbo.json) · [模组 ZIP](https://github.com/K1eersyKora/fvtt-combat-panel/releases/download/3d-perf-cache-v1.0.0/fvtt-3d-canvas-turbo-1.0.0.zip) · [模组源码](submodules/fvtt-3d-canvas-turbo/)
+- **FVTT 本地缓存客户端与同步网关（0.2.0）**：无需 Foundry 内置插件，通过同机同步网关 + Windows 桌面端内容寻址缓存与离线资源包一键导入，实现首次进服大体积 3D 模型 0 字节服务器出流量与单文件增量更新。
+  - 玩家 [Windows 客户端 ZIP](https://github.com/K1eersyKora/fvtt-combat-panel/releases/download/3d-perf-cache-v1.0.0/FVTT-Cache-Client-0.2.0.zip) · 管理员 [同步网关 ZIP](https://github.com/K1eersyKora/fvtt-combat-panel/releases/download/3d-perf-cache-v1.0.0/FVTT-Cache-Sync-0.2.0.zip) · [SHA256SUMS](https://github.com/K1eersyKora/fvtt-combat-panel/releases/download/3d-perf-cache-v1.0.0/SHA256SUMS.json)
+  - [中文使用说明](docs/3D-PERF-AND-CACHE.md) · [发行页](https://github.com/K1eersyKora/fvtt-combat-panel/releases/tag/3d-perf-cache-v1.0.0) · [客户端与网关源码](cache-client/)
+
 ## 文档
 
 - [更新说明](CHANGELOG.md) · [面板安装与使用](docs/USAGE.md) · [各模组功能与依赖](docs/MODULES.md)
 - [统一自动化与迁移 API](docs/AUTOMATION.md) · [43 项模板目录](docs/ITEM-CATALOG.md)
 - [三维跑团与方块建造上手](docs/3D-USAGE.md) · [3D 地图生成、易错部位和排错](docs/3D-MAP-GUIDE.md)
 - [本版验证范围](docs/VALIDATION.md)
+- [3D Canvas 加速与本地缓存客户端](docs/3D-PERF-AND-CACHE.md)
 
 根目录是战斗面板，其余八个模块的可编辑源码位于 `submodules/<模块ID>/`。模板 JSON 位于 `submodules/mystic-weapon-pack/sources/`。两个三维工具的动画来源与许可见各自的 `assets/fx/ATTRIBUTION.txt`。

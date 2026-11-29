@@ -1,0 +1,9 @@
+{
+  "name": "fvtt-cache-client",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent Foundry client with persistent assets and verified world deltas",
+  "scripts": { "test": "node ../test/test-e2e-zero-traffic.mjs", "start": "node src/desktop-host.mjs", "server": "node src/server-main.mjs" },
+  "dependencies": { "ws": "8.23.0" }
+}

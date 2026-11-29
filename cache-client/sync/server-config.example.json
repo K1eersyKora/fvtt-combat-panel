@@ -1,0 +1,9 @@
+{
+  "upstream": "http://127.0.0.1:30000",
+  "bind": "127.0.0.1",
+  "port": 43435,
+  "cacheDir": "C:/FoundryVTT/CacheSync",
+  "dataRoot": "C:/FoundryVTT/Data",
+  "appRoot": "C:/Program Files/Foundry Virtual Tabletop/resources/app",
+  "worldDelta": true
+}

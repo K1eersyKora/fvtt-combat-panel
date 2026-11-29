@@ -1,0 +1,15 @@
+{
+  "id": "fvtt-3d-canvas-turbo",
+  "title": "3D Canvas 渲染加速与显存优化",
+  "description": "零依赖的 Foundry VTT 3D Canvas (levels-3d-preview) 运行时性能优化补丁：选中描边裁剪、零画损阴影缓存、雾效合并、切景显存 LRU 自动回收与安全静态 GLB 实例化合批。",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13.351"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "manifest": "https://github.com/K1eersyKora/fvtt-combat-panel/releases/download/3d-perf-cache-v1.0.0/fvtt-3d-canvas-turbo.json",
+  "download": "https://github.com/K1eersyKora/fvtt-combat-panel/releases/download/3d-perf-cache-v1.0.0/fvtt-3d-canvas-turbo-1.0.0.zip"
+}
